@@ -1,0 +1,7 @@
+D:/YugaConnector/out/build/x64-Debug/CMakeFiles/YugaConnector.dir
+D:/YugaConnector/out/build/x64-Debug/CMakeFiles/YugaTestApp.dir
+D:/YugaConnector/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+D:/YugaConnector/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
+D:/YugaConnector/out/build/x64-Debug/CMakeFiles/list_install_components.dir
+D:/YugaConnector/out/build/x64-Debug/CMakeFiles/install.dir
+D:/YugaConnector/out/build/x64-Debug/CMakeFiles/install/local.dir

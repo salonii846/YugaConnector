@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                // 1. Path to your vcpkg-installed Poco headers (Fixes the error)
+                "D:/vcpkg/installed/x64-windows/include",
+                // 2. Path to your project's local headers
+                "${workspaceFolder}/src", 
+                // 3. Recursive search for all other files
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "D:\\Visual Studio\\VC\\Tools\\MSVC\\[VERSION]\\bin\\HostX64\\x64\\cl.exe",
+            "intelliSenseMode": "windows-msvc-x64" // Use the full, modern mode for 64-bit Windows
+        }
+    ],
+    "version": 4
+}

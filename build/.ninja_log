@@ -1,0 +1,5 @@
+# ninja log v6
+41	3155	7849949081648874	CMakeFiles/YugaTestApp.dir/main.cpp.obj	3d8420809a1926a2
+25	3031	7849940409975574	CMakeFiles/YugaConnector.dir/src/YugaConnector.cpp.obj	4250cb493a27e15a
+3032	3266	7849940439943916	YugaConnector.lib	b4e2a1fccfd77449
+3158	13185	7849949112798414	YugaTestApp.exe	582e12295c8d8d1c

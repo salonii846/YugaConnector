@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/YugaConnector/build",
+  "command": "\"D:\\Visual Studio\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -DPOCO_CMAKE -DPOCO_ENABLE_CPP11 -DPOCO_ENABLE_CPP14 -DPOCO_OS_FAMILY_WINDOWS -DPOCO_UNBUNDLED -DSQLParser_EXPORTS -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_DEBUG -D_UNICODE -ID:\\YugaConnector\\src -external:ID:\\vcpkg\\installed\\x64-windows\\include -external:ID:\\vcpkg\\installed\\x64-windows\\include\\server -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /FoCMakeFiles\\YugaConnector.dir\\src\\YugaConnector.cpp.obj /FdCMakeFiles\\YugaConnector.dir\\YugaConnector.pdb /FS -c D:\\YugaConnector\\src\\YugaConnector.cpp",
+  "file": "D:\\YugaConnector\\src\\YugaConnector.cpp",
+  "output": "CMakeFiles\\YugaConnector.dir\\src\\YugaConnector.cpp.obj"
+},
+{
+  "directory": "D:/YugaConnector/build",
+  "command": "\"D:\\Visual Studio\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -DPOCO_CMAKE -DPOCO_ENABLE_CPP11 -DPOCO_ENABLE_CPP14 -DPOCO_OS_FAMILY_WINDOWS -DPOCO_UNBUNDLED -DSQLParser_EXPORTS -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_DEBUG -D_UNICODE -ID:\\YugaConnector\\src -external:ID:\\vcpkg\\installed\\x64-windows\\include -external:ID:\\vcpkg\\installed\\x64-windows\\include\\server -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /FoCMakeFiles\\YugaTestApp.dir\\main.cpp.obj /FdCMakeFiles\\YugaTestApp.dir\\ /FS -c D:\\YugaConnector\\main.cpp",
+  "file": "D:\\YugaConnector\\main.cpp",
+  "output": "CMakeFiles\\YugaTestApp.dir\\main.cpp.obj"
+}
+]

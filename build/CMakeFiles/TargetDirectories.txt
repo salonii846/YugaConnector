@@ -1,0 +1,7 @@
+D:/YugaConnector/build/CMakeFiles/YugaConnector.dir
+D:/YugaConnector/build/CMakeFiles/YugaTestApp.dir
+D:/YugaConnector/build/CMakeFiles/edit_cache.dir
+D:/YugaConnector/build/CMakeFiles/rebuild_cache.dir
+D:/YugaConnector/build/CMakeFiles/list_install_components.dir
+D:/YugaConnector/build/CMakeFiles/install.dir
+D:/YugaConnector/build/CMakeFiles/install/local.dir

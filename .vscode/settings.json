@@ -1,0 +1,10 @@
+{
+    // ... any other workspace settings ...
+
+    "cmake.configureSettings": {
+        "CMAKE_TOOLCHAIN_FILE": "D:/vcpkg/scripts/buildsystems/vcpkg.cmake"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+
+    // ...
+}
